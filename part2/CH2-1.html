@@ -668,7 +668,7 @@ window.addEventListener('scroll', () => {
 </script>
 <script>document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{const id=btn.dataset.copy;const text=document.getElementById(id).textContent;const status=document.querySelector('[data-copy-status="'+id+'"]');try{await navigator.clipboard.writeText(text);status.textContent='已複製，請貼到對應的生成輸入框。'}catch(e){status.textContent='無法自動複製；請選取下方完整指令，按 Ctrl+C／Cmd+C。'}}));</script>
 <script src="../assets/course-shell/map.js"></script>
-<script>window.__COURSE_SHELL=Object.assign({"course": "gemini-ai", "storeKey": "gemini-ai_progress_v1", "prefKey": "gemini-ai_prefs_v1", "page": {"type": "lesson", "key": "part2/CH2-1.html", "rel": "../", "ch": 7, "les": 5, "label": "第七章 7-5：從工作條件整理排班規則"}},{map:window.__COURSE_MAP});</script>
+<script>window.__COURSE_SHELL=Object.assign({"course": "gemini-ai", "storeKey": "gemini-ai_progress_v1", "prefKey": "gemini-ai_prefs_v1", "page": {"type": "lesson", "key": "part2/CH2-1.html", "rel": "../", "ch": 7, "les": 5, "label": "第七章 7-5：從工作條件整理排班規則"}, "adapter": {"features": {"autoLink": false}}},{map:window.__COURSE_MAP});</script>
 <script src="../assets/course-shell/course-shell.js" defer></script>
 </body>
 </html>

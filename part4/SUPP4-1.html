@@ -687,7 +687,7 @@ window.addEventListener('scroll', () => {
 </script>
 <script>document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{const id=btn.dataset.copy;const text=document.getElementById(id).textContent;const status=document.querySelector('[data-copy-status="'+id+'"]');try{await navigator.clipboard.writeText(text);status.textContent='已複製，請貼到對應的生成輸入框。'}catch(e){status.textContent='無法自動複製；請選取下方完整指令，按 Ctrl+C／Cmd+C。'}}));</script>
 <script src="../assets/course-shell/map.js"></script>
-<script>window.__COURSE_SHELL=Object.assign({"course": "gemini-ai", "storeKey": "gemini-ai_progress_v1", "prefKey": "gemini-ai_prefs_v1", "page": {"type": "lesson", "key": "part4/SUPP4-1.html", "rel": "../", "ch": 9, "les": 2, "label": "第九章 9-2：補充：多案例成果保存與重開"}},{map:window.__COURSE_MAP});</script>
+<script>window.__COURSE_SHELL=Object.assign({"course": "gemini-ai", "storeKey": "gemini-ai_progress_v1", "prefKey": "gemini-ai_prefs_v1", "page": {"type": "lesson", "key": "part4/SUPP4-1.html", "rel": "../", "ch": 9, "les": 2, "label": "第九章 9-2：補充：多案例成果保存與重開"}, "adapter": {"features": {"autoLink": false}}},{map:window.__COURSE_MAP});</script>
 <script src="../assets/course-shell/course-shell.js" defer></script>
 </body>
 </html>
